@@ -5,8 +5,7 @@ import handler from './api/parties.js';
 const paths = {
   '/':['index.html','text/html; charset=utf-8'],
   '/style.css':['style.css','text/css; charset=utf-8'],
-  '/app.js':['app.js','text/javascript; charset=utf-8'],
-  '/hero.webp':['hero.webp','image/webp']
+  '/app.js':['app.js','text/javascript; charset=utf-8']
 };
 createServer(async (req,res) => {
   const path = new URL(req.url,'http://localhost').pathname;
