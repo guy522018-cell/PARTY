@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11111a">
+<title>게임 패치 노트 — 파티큐</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/patches.js"></script>
+</head>
+<body>
+<header class="header"><div class="wrap bar">
+<a class="brand" href="/" aria-label="파티큐 홈"><span class="brand-icon">◈</span> PARTY<span>QUEUE</span></a>
+<nav aria-label="메인 메뉴"><a class="nav" href="/">파티 찾기</a><a class="nav" href="/?view=mine">내 파티</a><a class="nav active" href="/patches" aria-current="page">패치 노트</a></nav>
+</div></header>
+<main class="wrap">
+<section class="patch-banner" aria-labelledby="patch-title">
+<h1 id="patch-title">게임 패치 노트</h1>
+<p>게임별 최근 업데이트와 공식 패치 내역을 확인하세요.</p>
+</section>
+<section class="lobby" aria-labelledby="recent-patches">
+<div class="section-head"><div><h2 id="recent-patches">최근 업데이트</h2><p id="patch-count" role="status">패치 목록을 불러오는 중…</p></div>
+<label class="search"><span aria-hidden="true">⌕</span><input id="patch-search" type="search" placeholder="버전, 제목, 변경 사항 검색" aria-label="패치 노트 검색"></label></div>
+<div id="patch-filters" class="filters" aria-label="게임 필터"></div>
+<p id="patch-error" class="notice" role="status" hidden></p>
+<div id="patches" class="patch-list"></div>
+<div id="patch-more" class="actions" hidden><button class="secondary" id="show-more">더 보기</button></div>
+</section>
+<section class="patch-sources" aria-labelledby="patch-sources-title"><h2 id="patch-sources-title">공식 패치 기록</h2><div id="patch-archives" class="filters"></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="/"><span class="brand-icon">◈</span> PARTY<span>QUEUE</span></a><span>함께 할 팀원을 만나는 곳</span></footer>
+</body>
+</html>

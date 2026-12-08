@@ -1,1 +1,1 @@
-{"name":"party-queue","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.js","check":"node --check public/app.js && node --check api/parties.js && node --check server.js"}}
+{"name":"party-queue","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.js","check":"node --check public/app.js && node --check api/parties.js && node --check api/patches.js && node --check public/patches.js && node --check server.js"}}

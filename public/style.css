@@ -58,3 +58,22 @@ form,.fields{display:grid;gap:11px}
 #dialog-error{color:#ffa8b2;font-size:13px;margin-top:8px}.details{display:grid;gap:12px;font-size:14px;overflow-wrap:anywhere;white-space:pre-line}.toast{position:fixed;bottom:20px;right:20px;padding:12px 17px;border:1px solid #6a50a0;border-radius:9px;background:#302244;z-index:2}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:575px){.wrap{width:calc(100% - 28px)}.bar{gap:7px;min-height:59px}.brand{font-size:15px}.brand .brand-icon{width:22px;height:22px;margin-right:2px;font-size:18px}.nav{font-size:12px;padding:0 3px}nav{gap:6px}.create{font-size:11px;padding:7px 6px}.hero{margin-top:16px;min-height:242px}.hero-copy{padding:24px 19px}.hero p{font-size:13px;max-width:230px}.section-head{align-items:stretch;flex-direction:column}.search input{width:100%}.grid{grid-template-columns:1fr}.lobby{margin-top:25px}.filters{gap:5px}.filter{padding:7px 8px}.list-head{margin-top:12px}}
+nav a.nav{display:flex;align-items:center}
+.patch-banner{margin-top:32px;padding:30px 36px;border:1px solid #41305d;border-radius:16px;background:linear-gradient(110deg,#17121f,#2d1d45)}
+.patch-banner h1{font-size:clamp(30px,5vw,48px);margin:0 0 8px}
+.patch-banner p,.patch-summary,.patch-date{color:var(--muted)}
+.patch-list{display:grid;gap:9px}
+.patch-row{display:grid;grid-template-columns:155px minmax(0,1fr) auto;align-items:center;gap:16px;padding:15px 18px;border:1px solid var(--line);border-radius:11px;background:var(--panel)}
+.patch-game{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--game)}
+.patch-date{font-size:12px;font-variant-numeric:tabular-nums}
+.patch-content h3{margin:3px 0;font-size:16px;overflow-wrap:anywhere}
+.patch-summary{font-size:13px;line-height:1.55}
+.patch-link{white-space:nowrap;font-size:12px}
+.patch-sources{margin:0 0 40px}
+.patch-sources h2{font-size:21px}
+@media(max-width:575px){
+  .patch-banner{margin-top:16px;padding:21px 18px}.patch-banner p{font-size:13px}
+  .patch-row{grid-template-columns:minmax(0,1fr) auto;gap:9px;padding:12px}
+  .patch-content{grid-column:1/-1;grid-row:2}.patch-link{padding:6px 8px}
+}
+@media(max-width:360px){.bar .brand{font-size:13px}.bar .brand-icon{display:none}.bar nav{gap:4px}.bar .nav{font-size:11px}}

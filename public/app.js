@@ -186,6 +186,7 @@ $('#parties').addEventListener('click',event=>{
 });
 $('#search').addEventListener('input',render);
 $('#open-only').addEventListener('change',render);
-render();
+if (new URLSearchParams(location.search).get('view') === 'mine') setView('mine');
+else render();
 load();
 setInterval(load,15000);

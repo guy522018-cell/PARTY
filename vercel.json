@@ -1,1 +1,1 @@
-{"framework":null,"outputDirectory":"public"}
+{"framework": null, "outputDirectory": "public", "rewrites": [{"source": "/patches", "destination": "/patches.html"}]}

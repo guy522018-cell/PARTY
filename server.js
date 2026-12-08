@@ -1,14 +1,22 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import handler from './api/parties.js';
+import patchHandler from './api/patches.js';
 
 const paths = {
   '/':['index.html','text/html; charset=utf-8'],
   '/style.css':['style.css','text/css; charset=utf-8'],
-  '/app.js':['app.js','text/javascript; charset=utf-8']
+  '/app.js':['app.js','text/javascript; charset=utf-8'],
+  '/patches':['patches.html','text/html; charset=utf-8'],
+  '/patches.js':['patches.js','text/javascript; charset=utf-8'],
+  '/patch-snapshot.json':['patch-snapshot.json','application/json; charset=utf-8']
 };
 createServer(async (req,res) => {
   const path = new URL(req.url,'http://localhost').pathname;
+  if (path === '/api/patches') {
+    await patchHandler(req,res);
+    return;
+  }
   if (path === '/api/parties') {
     if (req.method === 'POST') {
       try {
